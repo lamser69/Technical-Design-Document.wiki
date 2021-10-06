@@ -81,7 +81,7 @@ Table of Content3
 
 7Other Notes9
 
-1	Introduction
+## 1	Introduction
 
 Incremental Game adalah sebuah game casual dimana player harus mentap-tap atau juga menclick 
 Untuk mendapatkan sebuah coin dan meng upgradenya menjadi banyak.
@@ -100,7 +100,7 @@ Target utama dari game ini adalah mendapatkan coin sebanyak banyaknya. Pemain ha
 
 
 
-2	Technical Overview
+## 2	Technical Overview
 
  2.1	Target System Requirements
 
@@ -139,7 +139,7 @@ Programming language  :	C#
 
 
 
-3	Technical Feature
+## 3	Technical Feature
 
 3.1	Unlock Resources
 
@@ -173,12 +173,12 @@ Dengan menggunakan tap area yang melingkupi seluruh area player dapat men-tap se
 
 
 
-4	Technical Design
+## 4	Technical Design
 
 4.1	Class Diagram
 
-## Static
-! [image] (file:///C:/Users/lms/Downloads/Untitled%20Diagram.drawio.png)
+
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/90310238/136254100-2eda9d58-0e34-4ec4-89ec-2048f6ca7e93.png)
 
 
 
