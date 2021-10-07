@@ -1,5 +1,5 @@
-Technical Design Document
- [Incremental Game]
+## Technical Design Document
+ ## [Incremental Game]
 
 
 
@@ -176,9 +176,59 @@ Dengan menggunakan tap area yang melingkupi seluruh area player dapat men-tap se
 ## 4	Technical Design
 
 4.1	Class Diagram
+![pg-chp9](https://user-images.githubusercontent.com/90310238/136366882-18775ee6-f8f2-41bf-bd94-56a00b46ab6a.PNG)
 
+
+
+4.2 Activity Diagram
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/90310238/136254100-2eda9d58-0e34-4ec4-89ec-2048f6ca7e93.png)
+
+
+## 5. Administrative Data
+
+5.1 Server
+
+| item | value  | Note |
+| ----------- | ----------- | ----------- |
+| Host IP |   |    |
+| Domain Name |   |   |
+| Username |   |   |
+| PAssword |   |   |
+
+5.2 Database
+| item | value  | Note |
+| ----------- | ----------- | ----------- |
+| Host IP |   |    |
+| Domain Name |   |   |
+| server username |   |   |
+| Server Password |   |   |
+| DB Username |   |   |
+| DB Password |   |   |
+
+
+5.3 Other
+
+
+| item | value  | Note |
+| ----------- | ----------- | ----------- |
+| Google store account |   |    |
+| Apple developer id |   |   |
+| Username |   |   |
+| PAssword |   |   |
+
+
+## 6 Reusable Codes
+
+6.1 Modul A
+
+6.1.1 Description
+
+
+6.1.2 How to Use
+
+
+## 7 Other Notes
 
 
 
